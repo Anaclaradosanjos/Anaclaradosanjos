@@ -1,0 +1,36 @@
+name: Validar portfólio
+on:
+  push:
+    paths:
+      - README.md
+      - assets/**
+      - .github/workflows/validar.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validar SVGs e referências do README
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          from xml.etree import ElementTree
+
+          markdown = Path('README.md').read_text(encoding='utf-8')
+          sources = set(re.findall(r'src="(assets/[^"]+.svg)"', markdown))
+          if not sources:
+              raise SystemExit('Nenhum SVG local referenciado no README')
+          for source in sorted(sources):
+              root = ElementTree.parse(source).getroot()
+              if root.tag != '{http://www.w3.org/2000/svg}svg' or not root.get('viewBox'):
+                  raise SystemExit(f'SVG inválido ou sem viewBox: {source}')
+              print(f'OK: {source}')
+          PY

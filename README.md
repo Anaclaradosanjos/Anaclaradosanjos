@@ -10,11 +10,15 @@ Estudo **Desenvolvimento de Sistemas** e busco minha primeira oportunidade em TI
 
 ## Projetos em destaque
 
+<a href="https://uai-bora.vercel.app/"><img src="assets/uai-bora.svg" width="840" alt="Abrir projeto Uai Bora" /></a>
+
 ### Uai Bora · Cultura e lazer em Belo Horizonte
 
 Projeto em equipe apresentado na Feira Técnica. A aplicação reúne lugares, eventos e sugestões da comunidade. **Next.js, TypeScript e Supabase**.
 
 [Experimentar a aplicação](https://uai-bora.vercel.app/) · [Repositório de documentação](https://github.com/Anaclaradosanjos/uai-bora-relatorio)
+
+<a href="https://github.com/Anaclaradosanjos/tenis-mavie"><img src="assets/mavie.svg" width="840" alt="Abrir projeto Tênis Mavie" /></a>
 
 ### Tênis Mavie · Vitrine de e-commerce
 
@@ -22,11 +26,15 @@ Interface para uma loja de tênis, com capturas da aplicação no repositório. 
 
 [Ver repositório](https://github.com/Anaclaradosanjos/tenis-mavie)
 
+<a href="https://github.com/Anaclaradosanjos/acaiinterativo"><img src="assets/acai.svg" width="840" alt="Abrir projeto Açaí Interativo" /></a>
+
 ### Açaí Interativo · Cardápio web
 
 Projeto de cardápio digital. **React, TypeScript e Vite**.
 
 [Ver repositório](https://github.com/Anaclaradosanjos/acaiinterativo)
+
+<a href="https://github.com/Anaclaradosanjos/CRUD_ana_sistemas-"><img src="assets/crud.svg" width="840" alt="Abrir projeto CRUD Ana Sistemas" /></a>
 
 ### CRUD Ana Sistemas · Modelagem de dados
 
@@ -46,5 +54,7 @@ Projeto acadêmico de um sistema de notas com alunos, disciplinas e professores.
 ![Git](https://img.shields.io/badge/Git-202124?style=flat-square&logo=git&logoColor=E8EAED) ![GitHub](https://img.shields.io/badge/GitHub-202124?style=flat-square&logo=github&logoColor=E8EAED) ![Vercel](https://img.shields.io/badge/Vercel-202124?style=flat-square&logo=vercel&logoColor=E8EAED)
 
 ## Atividade no GitHub
+
+<img src="assets/contribuicoes.svg" width="840" alt="Calendário animado em prata, com ${cal.count} contribuições no recorte exibido" />
 
 [Ver meu histórico público de contribuições](https://github.com/Anaclaradosanjos#contribution-activity)

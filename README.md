@@ -4,7 +4,7 @@
 
 Estudo **Desenvolvimento de Sistemas** e busco minha primeira oportunidade em TI. Me interesso por **Engenharia de Software, desenvolvimento web, inteligência artificial, automação e MarTech**.
 
-[![PORTFÓLIO · UAI BORA](https://img.shields.io/badge/PORTF%C3%93LIO-UAI%20BORA-E7E8EB?style=for-the-badge)](https://uai-bora.vercel.app/)
+[![PORTFÓLIO · UAI BORA](https://img.shields.io/badge/PORTF%C3%93LIO-UAI%20BORA-E7E8EB?style=for-the-badge)](https://uai-bora.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-242528?style=for-the-badge)](https://www.linkedin.com/in/anaclaradlima/)
 
 <img src="assets/terminal.svg" width="840" alt="Terminal animado com tecnologias e interesses profissionais" />
 

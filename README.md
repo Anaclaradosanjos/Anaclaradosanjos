@@ -55,6 +55,6 @@ Projeto acadêmico de um sistema de notas com alunos, disciplinas e professores.
 
 ## Atividade no GitHub
 
-<img src="assets/contribuicoes.svg" width="840" alt="Calendário animado em prata, com ${cal.count} contribuições no recorte exibido" />
+<img src="assets/contribuicoes.svg" width="840" alt="Calendário animado em prata, com 73 contribuições no recorte exibido" />
 
 [Ver meu histórico público de contribuições](https://github.com/Anaclaradosanjos#contribution-activity)
